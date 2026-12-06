@@ -1,0 +1,796 @@
+[
+  {
+    "test_q": [
+      { "question": "LCM of 4 and 10?", "answer": "20" },
+      {
+        "question": "Reaction when electricity passes through water?",
+        "answer": "Electrolysis"
+      },
+      { "question": "Who led Bardoli Satyagraha?", "answer": "Patel" },
+      { "question": "Formula of Plaster of Paris?", "answer": "CaSO4" },
+      {
+        "question": "In which year did Chauri Chaura incident occur?",
+        "answer": "1922"
+      },
+      { "question": "Which part of brain controls BP?", "answer": "Medulla" },
+      {
+        "question": "USA is an example of which federation?",
+        "answer": "Coming Together"
+      },
+      {
+        "question": "Area of minor sector (r=10, angle=90, pi=3.14)?",
+        "answer": "78.5"
+      },
+      { "question": "Which mirror is used in vehicles?", "answer": "Convex" },
+      {
+        "question": "Which sector contributes most to GDP?",
+        "answer": "Tertiary"
+      },
+      { "question": "If 3 cot A = 4, find tan A.", "answer": "3/4" },
+      { "question": "In which year Zollverein was formed?", "answer": "1834" },
+      { "question": "Probability of impossible event?", "answer": "0" },
+      { "question": "SI unit of electric resistance?", "answer": "Ohm" },
+      {
+        "question": "HCF of smallest prime and smallest composite?",
+        "answer": "2"
+      }
+    ],
+    "dup_test_q": [
+      { "question": "LCM of 4 and 10?", "answer": "20" },
+      {
+        "question": "Reaction when electricity passes through water?",
+        "answer": "Electrolysis"
+      },
+      { "question": "Who led Bardoli Satyagraha?", "answer": "Patel" },
+      { "question": "Formula of Plaster of Paris?", "answer": "CaSO4" },
+      {
+        "question": "In which year did Chauri Chaura incident occur?",
+        "answer": "1922"
+      },
+      { "question": "Which part of brain controls BP?", "answer": "Medulla" },
+      {
+        "question": "USA is an example of which federation?",
+        "answer": "Coming Together"
+      },
+      {
+        "question": "Area of minor sector (r=10, angle=90, pi=3.14)?",
+        "answer": "78.5"
+      },
+      { "question": "Which mirror is used in vehicles?", "answer": "Convex" },
+      {
+        "question": "Which sector contributes most to GDP?",
+        "answer": "Tertiary"
+      },
+      { "question": "If 3 cot A = 4, find tan A.", "answer": "3/4" },
+      { "question": "In which year Zollverein was formed?", "answer": "1834" },
+      { "question": "Probability of impossible event?", "answer": "0" },
+      { "question": "SI unit of electric resistance?", "answer": "Ohm" },
+      {
+        "question": "HCF of smallest prime and smallest composite?",
+        "answer": "2"
+      }
+    ],
+    "arr1": [
+      { "question": "HCF of 2 and 4?", "answer": "2" },
+      { "question": "Acid in ant sting?", "answer": "Formic" },
+      { "question": "Who founded Forward Bloc?", "answer": "Bose" },
+      { "question": "SI unit of resistance?", "answer": "Ohm" },
+      { "question": "Black soil is ideal for?", "answer": "Cotton" },
+      { "question": "Max zeroes of linear polynomial?", "answer": "1" },
+      { "question": "Lustrous non-metal?", "answer": "Iodine" },
+      { "question": "Gandhi returned to India in?", "answer": "1915" },
+      { "question": "Value of cos 0?", "answer": "1" },
+      { "question": "Organ secreting bile?", "answer": "Liver" }
+    ],
+    "dup_arr1": [
+      { "question": "HCF of 2 and 4?", "answer": "2" },
+      { "question": "Acid in ant sting?", "answer": "Formic" },
+      { "question": "Who founded Forward Bloc?", "answer": "Bose" },
+      { "question": "SI unit of resistance?", "answer": "Ohm" },
+      { "question": "Black soil is ideal for?", "answer": "Cotton" },
+      { "question": "Max zeroes of linear polynomial?", "answer": "1" },
+      { "question": "Lustrous non-metal?", "answer": "Iodine" },
+      { "question": "Gandhi returned to India in?", "answer": "1915" },
+      { "question": "Value of cos 0?", "answer": "1" },
+      { "question": "Organ secreting bile?", "answer": "Liver" }
+    ]
+  },
+  {
+    "arr2": [
+      { "question": "Product of zeroes of x^2+7x+12?", "answer": "12" },
+      { "question": "Gas when HCl reacts with Na2CO3?", "answer": "CO2" },
+      { "question": "Who composed Vande Mataram?", "answer": "Bankim" },
+      { "question": "SI unit of power of lens?", "answer": "Dioptre" },
+      { "question": "Crop season starting with monsoon?", "answer": "Kharif" },
+      { "question": "Distance of (-5,0) from origin?", "answer": "5" },
+      { "question": "Liquid metal at room temp?", "answer": "Mercury" },
+      { "question": "Symbol on Germania's crown?", "answer": "Oak" },
+      { "question": "Respiratory pigment in RBC?", "answer": "Haemoglobin" },
+      { "question": "Service sector is also called?", "answer": "Tertiary" }
+    ],
+    "dup_arr2": [
+      { "question": "Product of zeroes of x^2+7x+12?", "answer": "12" },
+      { "question": "Gas when HCl reacts with Na2CO3?", "answer": "CO2" },
+      { "question": "Who composed Vande Mataram?", "answer": "Bankim" },
+      { "question": "SI unit of power of lens?", "answer": "Dioptre" },
+      { "question": "Crop season starting with monsoon?", "answer": "Kharif" },
+      { "question": "Distance of (-5,0) from origin?", "answer": "5" },
+      { "question": "Liquid metal at room temp?", "answer": "Mercury" },
+      { "question": "Symbol on Germania's crown?", "answer": "Oak" },
+      { "question": "Respiratory pigment in RBC?", "answer": "Haemoglobin" },
+      { "question": "Service sector is also called?", "answer": "Tertiary" }
+    ]
+  },
+  {
+    "arr3": [
+      { "question": "Common difference of AP: 10, 7, 4...?", "answer": "-3" },
+      { "question": "Formula of washing soda?", "answer": "Na2CO3" },
+      { "question": "Led Awadh peasant movement?", "answer": "Ramchandra" },
+      { "question": "Mirror used as rear-view?", "answer": "Convex" },
+      {
+        "question": "Local govt body in large cities?",
+        "answer": "Corporation"
+      },
+      { "question": "Probability of impossible event?", "answer": "0" },
+      {
+        "question": "Functional group in butanoic acid?",
+        "answer": "Carboxylic"
+      },
+      { "question": "Cradle of European civilization?", "answer": "Greece" },
+      { "question": "Brain part for equilibrium?", "answer": "Cerebellum" },
+      {
+        "question": "Major iron-ore belt in Jharkhand/Odisha?",
+        "answer": "Odisha"
+      }
+    ],
+    "dup_arr3": [
+      { "question": "Common difference of AP: 10, 7, 4...?", "answer": "-3" },
+      { "question": "Formula of washing soda?", "answer": "Na2CO3" },
+      { "question": "Led Awadh peasant movement?", "answer": "Ramchandra" },
+      { "question": "Mirror used as rear-view?", "answer": "Convex" },
+      {
+        "question": "Local govt body in large cities?",
+        "answer": "Corporation"
+      },
+      { "question": "Probability of impossible event?", "answer": "0" },
+      {
+        "question": "Functional group in butanoic acid?",
+        "answer": "Carboxylic"
+      },
+      { "question": "Cradle of European civilization?", "answer": "Greece" },
+      { "question": "Brain part for equilibrium?", "answer": "Cerebellum" },
+      {
+        "question": "Major iron-ore belt in Jharkhand/Odisha?",
+        "answer": "Odisha"
+      }
+    ]
+  },
+  {
+    "arr4": [
+      { "question": "Midpoint of A(2,6) and B(6,2)?", "answer": "4,4" },
+      { "question": "Chemical name of bleaching powder?", "answer": "Calcium" },
+      { "question": "Designed Swaraj Flag?", "answer": "Gandhi" },
+      { "question": "Least distance of distinct vision?", "answer": "25" },
+      { "question": "List with Defence and Banking?", "answer": "Union" },
+      { "question": "If sin A = 1/2, acute angle A?", "answer": "30" },
+      {
+        "question": "Process converting oil to ghee?",
+        "answer": "Hydrogenation"
+      },
+      {
+        "question": "Painted 'The Dream of Worldwide...'?",
+        "answer": "Sorrieu"
+      },
+      { "question": "Nutrition mode in bread mould?", "answer": "Saprophytic" },
+      { "question": "Full form of HDI?", "answer": "Human" }
+    ],
+    "dup_arr4": [
+      { "question": "Midpoint of A(2,6) and B(6,2)?", "answer": "4,4" },
+      { "question": "Chemical name of bleaching powder?", "answer": "Calcium" },
+      { "question": "Designed Swaraj Flag?", "answer": "Gandhi" },
+      { "question": "Least distance of distinct vision?", "answer": "25" },
+      { "question": "List with Defence and Banking?", "answer": "Union" },
+      { "question": "If sin A = 1/2, acute angle A?", "answer": "30" },
+      {
+        "question": "Process converting oil to ghee?",
+        "answer": "Hydrogenation"
+      },
+      {
+        "question": "Painted 'The Dream of Worldwide...'?",
+        "answer": "Sorrieu"
+      },
+      { "question": "Nutrition mode in bread mould?", "answer": "Saprophytic" },
+      { "question": "Full form of HDI?", "answer": "Human" }
+    ]
+  },
+  {
+    "arr5": [
+      { "question": "Area of quadrant (r=7)?", "answer": "38.5" },
+      { "question": "Gas to prevent rancidity?", "answer": "Nitrogen" },
+      { "question": "Pact between Gandhi & Ambedkar?", "answer": "Poona" },
+      { "question": "Device to measure current?", "answer": "Ammeter" },
+      { "question": "Major ethnic group in Sri Lanka?", "answer": "Sinhala" },
+      { "question": "20th term of AP: 2, 6, 10...?", "answer": "78" },
+      { "question": "Hormone promoting cell division?", "answer": "Cytokinin" },
+      { "question": "Architect of German unification?", "answer": "Bismarck" },
+      { "question": "Formula of Plaster of Paris?", "answer": "CaSO4" },
+      {
+        "question": "Primitive farming on small land?",
+        "answer": "Subsistence"
+      }
+    ],
+    "dup_arr5": [
+      { "question": "Area of quadrant (r=7)?", "answer": "38.5" },
+      { "question": "Gas to prevent rancidity?", "answer": "Nitrogen" },
+      { "question": "Pact between Gandhi & Ambedkar?", "answer": "Poona" },
+      { "question": "Device to measure current?", "answer": "Ammeter" },
+      { "question": "Major ethnic group in Sri Lanka?", "answer": "Sinhala" },
+      { "question": "20th term of AP: 2, 6, 10...?", "answer": "78" },
+      { "question": "Hormone promoting cell division?", "answer": "Cytokinin" },
+      { "question": "Architect of German unification?", "answer": "Bismarck" },
+      { "question": "Formula of Plaster of Paris?", "answer": "CaSO4" },
+      {
+        "question": "Primitive farming on small land?",
+        "answer": "Subsistence"
+      }
+    ]
+  },
+  {
+    "arr6": [
+      { "question": "LCM of 12, 15, 21?", "answer": "420" },
+      { "question": "Color of CuO?", "answer": "Black" },
+      { "question": "1917 Satyagraha in Bihar?", "answer": "Champaran" },
+      { "question": "AC frequency in India?", "answer": "50" },
+      { "question": "Full form of IMR?", "answer": "Infant" },
+      { "question": "Discriminant of 2x^2-6x+3=0?", "answer": "12" },
+      { "question": "Enzyme in saliva?", "answer": "Amylase" },
+      { "question": "Wrote Gulamgiri?", "answer": "Phule" },
+      { "question": "Color bending least in prism?", "answer": "Red" },
+      { "question": "River project on Sutlej?", "answer": "Bhakra" }
+    ],
+    "dup_arr6": [
+      { "question": "LCM of 12, 15, 21?", "answer": "420" },
+      { "question": "Color of CuO?", "answer": "Black" },
+      { "question": "1917 Satyagraha in Bihar?", "answer": "Champaran" },
+      { "question": "AC frequency in India?", "answer": "50" },
+      { "question": "Full form of IMR?", "answer": "Infant" },
+      { "question": "Discriminant of 2x^2-6x+3=0?", "answer": "12" },
+      { "question": "Enzyme in saliva?", "answer": "Amylase" },
+      { "question": "Wrote Gulamgiri?", "answer": "Phule" },
+      { "question": "Color bending least in prism?", "answer": "Red" },
+      { "question": "River project on Sutlej?", "answer": "Bhakra" }
+    ]
+  },
+  {
+    "arr7": [
+      {
+        "question": "Tangent PA makes 40° with OP. Angle POA?",
+        "answer": "50"
+      },
+      { "question": "Silver halide used in photography?", "answer": "AgBr" },
+      { "question": "What was Zollverein?", "answer": "Union" },
+      { "question": "Guard cells regulate?", "answer": "Opening" },
+      { "question": "Coalition government formed by?", "answer": "Parties" },
+      { "question": "Sum of first 10 natural numbers?", "answer": "55" },
+      { "question": "Formula of alkenes?", "answer": "CnH2n" },
+      { "question": "Khilafat Committee formed at?", "answer": "Bombay" },
+      { "question": "Joule's law formula?", "answer": "I2Rt" },
+      {
+        "question": "Net Attendance Ratio expressed as?",
+        "answer": "Percentage"
+      }
+    ],
+    "dup_arr7": [
+      {
+        "question": "Tangent PA makes 40° with OP. Angle POA?",
+        "answer": "50"
+      },
+      { "question": "Silver halide used in photography?", "answer": "AgBr" },
+      { "question": "What was Zollverein?", "answer": "Union" },
+      { "question": "Guard cells regulate?", "answer": "Opening" },
+      { "question": "Coalition government formed by?", "answer": "Parties" },
+      { "question": "Sum of first 10 natural numbers?", "answer": "55" },
+      { "question": "Formula of alkenes?", "answer": "CnH2n" },
+      { "question": "Khilafat Committee formed at?", "answer": "Bombay" },
+      { "question": "Joule's law formula?", "answer": "I2Rt" },
+      {
+        "question": "Net Attendance Ratio expressed as?",
+        "answer": "Percentage"
+      }
+    ]
+  },
+  {
+    "arr8": [
+      { "question": "DE||BC, AD=2, DB=3, AE=4. EC?", "answer": "6" },
+      { "question": "pH range of human body?", "answer": "7.0" },
+      { "question": "Marianne and Germania were?", "answer": "Allegories" },
+      { "question": "Function of earth wire?", "answer": "Safety" },
+      {
+        "question": "Integration between countries is?",
+        "answer": "Globalisation"
+      },
+      {
+        "question": "Evaluate: 2tan^2(45) + cos^2(30) - sin^2(60)?",
+        "answer": "2"
+      },
+      { "question": "Tissue for food translocation?", "answer": "Phloem" },
+      { "question": "Started newspaper Kesari?", "answer": "Tilak" },
+      { "question": "Pencil looks bent due to?", "answer": "Refraction" },
+      { "question": "Mineral for aluminium?", "answer": "Bauxite" }
+    ],
+    "dup_arr8": [
+      { "question": "DE||BC, AD=2, DB=3, AE=4. EC?", "answer": "6" },
+      { "question": "pH range of human body?", "answer": "7.0" },
+      { "question": "Marianne and Germania were?", "answer": "Allegories" },
+      { "question": "Function of earth wire?", "answer": "Safety" },
+      {
+        "question": "Integration between countries is?",
+        "answer": "Globalisation"
+      },
+      {
+        "question": "Evaluate: 2tan^2(45) + cos^2(30) - sin^2(60)?",
+        "answer": "2"
+      },
+      { "question": "Tissue for food translocation?", "answer": "Phloem" },
+      { "question": "Started newspaper Kesari?", "answer": "Tilak" },
+      { "question": "Pencil looks bent due to?", "answer": "Refraction" },
+      { "question": "Mineral for aluminium?", "answer": "Bauxite" }
+    ]
+  },
+  {
+    "arr9": [
+      { "question": "P(prime on a die)?", "answer": "1/2" },
+      { "question": "Neutralisation forms salt and?", "answer": "Water" },
+      { "question": "Gandhi chose salt because it was?", "answer": "Common" },
+      { "question": "Can't see distant objects?", "answer": "Myopia" },
+      { "question": "Example of Residuary Subject?", "answer": "Computer" },
+      { "question": "TSA of hemisphere (r=7)?", "answer": "462" },
+      { "question": "Hormone for fight or flight?", "answer": "Adrenaline" },
+      { "question": "Salt March ended at?", "answer": "Dandi" },
+      { "question": "Resistance if length is doubled?", "answer": "Doubles" },
+      { "question": "Major beverage crop?", "answer": "Tea" }
+    ],
+    "dup_arr9": [
+      { "question": "P(prime on a die)?", "answer": "1/2" },
+      { "question": "Neutralisation forms salt and?", "answer": "Water" },
+      { "question": "Gandhi chose salt because it was?", "answer": "Common" },
+      { "question": "Can't see distant objects?", "answer": "Myopia" },
+      { "question": "Example of Residuary Subject?", "answer": "Computer" },
+      { "question": "TSA of hemisphere (r=7)?", "answer": "462" },
+      { "question": "Hormone for fight or flight?", "answer": "Adrenaline" },
+      { "question": "Salt March ended at?", "answer": "Dandi" },
+      { "question": "Resistance if length is doubled?", "answer": "Doubles" },
+      { "question": "Major beverage crop?", "answer": "Tea" }
+    ]
+  },
+  {
+    "arr10": [
+      { "question": "Mean=20, Median=22. Mode?", "answer": "26" },
+      {
+        "question": "Distilled water doesn't conduct due to lack of?",
+        "answer": "Ions"
+      },
+      {
+        "question": "Majority rules ignoring minority?",
+        "answer": "Majoritarianism"
+      },
+      { "question": "Ozone formed by which rays?", "answer": "UV" },
+      { "question": "Double coincidence in barter?", "answer": "Wants" },
+      { "question": "Find k if x=2 is root of 3x^2-kx-2=0?", "answer": "5" },
+      { "question": "Aqua regia is mixture of HCl and?", "answer": "HNO3" },
+      { "question": "'Printing is gift of God' said by?", "answer": "Luther" },
+      { "question": "Reflex action pathway?", "answer": "Arc" },
+      { "question": "Sustainable dev meets needs of?", "answer": "Future" }
+    ],
+    "dup_arr10": [
+      { "question": "Mean=20, Median=22. Mode?", "answer": "26" },
+      {
+        "question": "Distilled water doesn't conduct due to lack of?",
+        "answer": "Ions"
+      },
+      {
+        "question": "Majority rules ignoring minority?",
+        "answer": "Majoritarianism"
+      },
+      { "question": "Ozone formed by which rays?", "answer": "UV" },
+      { "question": "Double coincidence in barter?", "answer": "Wants" },
+      { "question": "Find k if x=2 is root of 3x^2-kx-2=0?", "answer": "5" },
+      { "question": "Aqua regia is mixture of HCl and?", "answer": "HNO3" },
+      { "question": "'Printing is gift of God' said by?", "answer": "Luther" },
+      { "question": "Reflex action pathway?", "answer": "Arc" },
+      { "question": "Sustainable dev meets needs of?", "answer": "Future" }
+    ]
+  },
+  {
+    "arr11": [
+      { "question": "Point dividing (-1,7) & (4,-3) in 2:3?", "answer": "1,3" },
+      { "question": "In ZnO+C, Carbon is?", "answer": "Oxidized" },
+      { "question": "Liberalism stands for?", "answer": "Freedom" },
+      { "question": "Stars twinkle due to?", "answer": "Refraction" },
+      { "question": "Power sharing reduces?", "answer": "Conflict" },
+      {
+        "question": "If cos A + cos^2 A = 1, sin^2 A + sin^4 A?",
+        "answer": "1"
+      },
+      { "question": "Transfer of pollen to stigma?", "answer": "Pollination" },
+      { "question": "Rich peasants wanted lower?", "answer": "Revenue" },
+      { "question": "Soft iron core increases?", "answer": "Magnetic field" },
+      {
+        "question": "Terms of Credit include collateral and?",
+        "answer": "Interest"
+      }
+    ],
+    "dup_arr11": [
+      { "question": "Point dividing (-1,7) & (4,-3) in 2:3?", "answer": "1,3" },
+      { "question": "In ZnO+C, Carbon is?", "answer": "Oxidized" },
+      { "question": "Liberalism stands for?", "answer": "Freedom" },
+      { "question": "Stars twinkle due to?", "answer": "Refraction" },
+      { "question": "Power sharing reduces?", "answer": "Conflict" },
+      {
+        "question": "If cos A + cos^2 A = 1, sin^2 A + sin^4 A?",
+        "answer": "1"
+      },
+      { "question": "Transfer of pollen to stigma?", "answer": "Pollination" },
+      { "question": "Rich peasants wanted lower?", "answer": "Revenue" },
+      { "question": "Soft iron core increases?", "answer": "Magnetic field" },
+      {
+        "question": "Terms of Credit include collateral and?",
+        "answer": "Interest"
+      }
+    ]
+  },
+  {
+    "arr12": [
+      { "question": "Sum of first 22 terms of AP: 8, 3...?", "answer": "-979" },
+      { "question": "Tooth decay starts below pH?", "answer": "5.5" },
+      {
+        "question": "Print Revolution means shift to?",
+        "answer": "Mechanical"
+      },
+      {
+        "question": "Fleming's Right-Hand Rule gives?",
+        "answer": "Magnetic field"
+      },
+      { "question": "Formal credit supervised by?", "answer": "RBI" },
+      { "question": "6m pole, 4m shadow. 28m shadow tower?", "answer": "42" },
+      { "question": "Ventricles pump blood under high?", "answer": "Pressure" },
+      { "question": "Gandhi-Irwin Pact led to 2nd?", "answer": "Round Table" },
+      { "question": "Bulb 220V/100W on 110V consumes?", "answer": "25" },
+      {
+        "question": "Indiscriminate resource use causes?",
+        "answer": "Depletion"
+      }
+    ],
+    "dup_arr12": [
+      { "question": "Sum of first 22 terms of AP: 8, 3...?", "answer": "-979" },
+      { "question": "Tooth decay starts below pH?", "answer": "5.5" },
+      {
+        "question": "Print Revolution means shift to?",
+        "answer": "Mechanical"
+      },
+      {
+        "question": "Fleming's Right-Hand Rule gives?",
+        "answer": "Magnetic field"
+      },
+      { "question": "Formal credit supervised by?", "answer": "RBI" },
+      { "question": "6m pole, 4m shadow. 28m shadow tower?", "answer": "42" },
+      { "question": "Ventricles pump blood under high?", "answer": "Pressure" },
+      { "question": "Gandhi-Irwin Pact led to 2nd?", "answer": "Round Table" },
+      { "question": "Bulb 220V/100W on 110V consumes?", "answer": "25" },
+      {
+        "question": "Indiscriminate resource use causes?",
+        "answer": "Depletion"
+      }
+    ]
+  },
+  {
+    "arr13": [
+      { "question": "Area of sector (r=6, angle=60) in pi?", "answer": "6pi" },
+      { "question": "Baking soda chemical name?", "answer": "NaHCO3" },
+      { "question": "Romanticism focused on?", "answer": "Culture" },
+      { "question": "Tyndall Effect causes?", "answer": "Scattering" },
+      { "question": "India has no official state?", "answer": "Religion" },
+      {
+        "question": "Zeroes double of 2x^2-5x-3, find p,q?",
+        "answer": "-5,-6"
+      },
+      { "question": "Isomer of n-butane?", "answer": "Isobutane" },
+      {
+        "question": "Civil Disobedience limitation: alienation of?",
+        "answer": "Dalits"
+      },
+      { "question": "Nephron is functional unit of?", "answer": "Kidney" },
+      {
+        "question": "Public facilities cannot be bought with?",
+        "answer": "Money"
+      }
+    ],
+    "dup_arr13": [
+      { "question": "Area of sector (r=6, angle=60) in pi?", "answer": "6pi" },
+      { "question": "Baking soda chemical name?", "answer": "NaHCO3" },
+      { "question": "Romanticism focused on?", "answer": "Culture" },
+      { "question": "Tyndall Effect causes?", "answer": "Scattering" },
+      { "question": "India has no official state?", "answer": "Religion" },
+      {
+        "question": "Zeroes double of 2x^2-5x-3, find p,q?",
+        "answer": "-5,-6"
+      },
+      { "question": "Isomer of n-butane?", "answer": "Isobutane" },
+      {
+        "question": "Civil Disobedience limitation: alienation of?",
+        "answer": "Dalits"
+      },
+      { "question": "Nephron is functional unit of?", "answer": "Kidney" },
+      {
+        "question": "Public facilities cannot be bought with?",
+        "answer": "Money"
+      }
+    ]
+  },
+  {
+    "arr14": [
+      {
+        "question": "Chord of larger circle touching smaller (r=5,3)?",
+        "answer": "8"
+      },
+      { "question": "Carbon forms covalent bonds by?", "answer": "Sharing" },
+      { "question": "CM of Sardinia-Piedmont?", "answer": "Cavour" },
+      { "question": "Tungsten has high?", "answer": "Melting point" },
+      { "question": "Decentralisation gives power to?", "answer": "Local" },
+      { "question": "Solve: 2x+3y=11, 2x-4y=-24. (x,y) = ?", "answer": "-2,5" },
+      { "question": "Saponification produces soap and?", "answer": "Alcohol" },
+      { "question": "Silk Routes were primarily for?", "answer": "Trade" },
+      { "question": "Image distance in eye remains?", "answer": "Same" },
+      {
+        "question": "Control soil erosion in hills via?",
+        "answer": "Terracing"
+      }
+    ],
+    "dup_arr14": [
+      {
+        "question": "Chord of larger circle touching smaller (r=5,3)?",
+        "answer": "8"
+      },
+      { "question": "Carbon forms covalent bonds by?", "answer": "Sharing" },
+      { "question": "CM of Sardinia-Piedmont?", "answer": "Cavour" },
+      { "question": "Tungsten has high?", "answer": "Melting point" },
+      { "question": "Decentralisation gives power to?", "answer": "Local" },
+      { "question": "Solve: 2x+3y=11, 2x-4y=-24. (x,y) = ?", "answer": "-2,5" },
+      { "question": "Saponification produces soap and?", "answer": "Alcohol" },
+      { "question": "Silk Routes were primarily for?", "answer": "Trade" },
+      { "question": "Image distance in eye remains?", "answer": "Same" },
+      {
+        "question": "Control soil erosion in hills via?",
+        "answer": "Terracing"
+      }
+    ]
+  },
+  {
+    "arr15": [
+      {
+        "question": "If 3rd term=4, 9th=-8. Which term is 0?",
+        "answer": "5th"
+      },
+      {
+        "question": "Highly reactive metals extracted by?",
+        "answer": "Electrolysis"
+      },
+      {
+        "question": "Non-Cooperation slowed due to cost of?",
+        "answer": "Khadi"
+      },
+      { "question": "Biodegradable wastes broken by?", "answer": "Microbes" },
+      {
+        "question": "Political party challenge: dynastic?",
+        "answer": "Succession"
+      },
+      { "question": "Find k for equal roots: kx(x-2)+6=0?", "answer": "6" },
+      { "question": "Glucose breakdown with O2 is?", "answer": "Aerobic" },
+      {
+        "question": "Balkans tension due to intense?",
+        "answer": "Nationalism"
+      },
+      {
+        "question": "Short-circuit occurs due to direct?",
+        "answer": "Contact"
+      },
+      { "question": "MNCs interlink production via?", "answer": "Partnership" }
+    ],
+    "dup_arr15": [
+      {
+        "question": "If 3rd term=4, 9th=-8. Which term is 0?",
+        "answer": "5th"
+      },
+      {
+        "question": "Highly reactive metals extracted by?",
+        "answer": "Electrolysis"
+      },
+      {
+        "question": "Non-Cooperation slowed due to cost of?",
+        "answer": "Khadi"
+      },
+      { "question": "Biodegradable wastes broken by?", "answer": "Microbes" },
+      {
+        "question": "Political party challenge: dynastic?",
+        "answer": "Succession"
+      },
+      { "question": "Find k for equal roots: kx(x-2)+6=0?", "answer": "6" },
+      { "question": "Glucose breakdown with O2 is?", "answer": "Aerobic" },
+      {
+        "question": "Balkans tension due to intense?",
+        "answer": "Nationalism"
+      },
+      {
+        "question": "Short-circuit occurs due to direct?",
+        "answer": "Contact"
+      },
+      { "question": "MNCs interlink production via?", "answer": "Partnership" }
+    ]
+  },
+  {
+    "arr16": [
+      { "question": "P(not red) if 3 red, 5 black?", "answer": "5/8" },
+      { "question": "Copper doesn't react with water or?", "answer": "Steam" },
+      { "question": "Image of Bharat is?", "answer": "Mata" },
+      { "question": "Convex lens (f=10), obj 25cm. v=?", "answer": "16.67" },
+      {
+        "question": "Distribution of legislative powers into 3?",
+        "answer": "Lists"
+      },
+      { "question": "Tangents at ends of diameter are?", "answer": "Parallel" },
+      { "question": "F2 ratio of dihybrid cross?", "answer": "9:3:3:1" },
+      { "question": "Corn Laws restricted?", "answer": "Imports" },
+      { "question": "Rheostat varies?", "answer": "Resistance" },
+      { "question": "Dams face opposition due to?", "answer": "Displacement" }
+    ],
+    "dup_arr16": [
+      { "question": "P(not red) if 3 red, 5 black?", "answer": "5/8" },
+      { "question": "Copper doesn't react with water or?", "answer": "Steam" },
+      { "question": "Image of Bharat is?", "answer": "Mata" },
+      { "question": "Convex lens (f=10), obj 25cm. v=?", "answer": "16.67" },
+      {
+        "question": "Distribution of legislative powers into 3?",
+        "answer": "Lists"
+      },
+      { "question": "Tangents at ends of diameter are?", "answer": "Parallel" },
+      { "question": "F2 ratio of dihybrid cross?", "answer": "9:3:3:1" },
+      { "question": "Corn Laws restricted?", "answer": "Imports" },
+      { "question": "Rheostat varies?", "answer": "Resistance" },
+      { "question": "Dams face opposition due to?", "answer": "Displacement" }
+    ]
+  },
+  {
+    "arr17": [
+      { "question": "If tan = 1, angle = ?", "answer": "45" },
+      { "question": "Iron + Steam -> Fe3O4 + ?", "answer": "H2" },
+      { "question": "Print culture spread via?", "answer": "Newspapers" },
+      { "question": "Urine formation starts with?", "answer": "Filtration" },
+      {
+        "question": "Democracy ensures accountability via?",
+        "answer": "Elections"
+      },
+      {
+        "question": "Volume of toy hemisphere+cone (h=2,d=4)?",
+        "answer": "25.12"
+      },
+      { "question": "Soaps form ____ in hard water.", "answer": "Scum" },
+      { "question": "Britain formed via long?", "answer": "Parliament" },
+      { "question": "Parallel connection gives same?", "answer": "Voltage" },
+      { "question": "Unorganised sector needs min?", "answer": "Wages" }
+    ],
+    "dup_arr17": [
+      { "question": "If tan = 1, angle = ?", "answer": "45" },
+      { "question": "Iron + Steam -> Fe3O4 + ?", "answer": "H2" },
+      { "question": "Print culture spread via?", "answer": "Newspapers" },
+      { "question": "Urine formation starts with?", "answer": "Filtration" },
+      {
+        "question": "Democracy ensures accountability via?",
+        "answer": "Elections"
+      },
+      {
+        "question": "Volume of toy hemisphere+cone (h=2,d=4)?",
+        "answer": "25.12"
+      },
+      { "question": "Soaps form ____ in hard water.", "answer": "Scum" },
+      { "question": "Britain formed via long?", "answer": "Parliament" },
+      { "question": "Parallel connection gives same?", "answer": "Voltage" },
+      { "question": "Unorganised sector needs min?", "answer": "Wages" }
+    ]
+  },
+  {
+    "arr18": [
+      { "question": "Value of sin^2 A + cos^2 A?", "answer": "1" },
+      { "question": "X2O dissolves in water, X is a?", "answer": "Metal" },
+      { "question": "Rinderpest is a cattle?", "answer": "Plague" },
+      { "question": "Rainbow formed by?", "answer": "Dispersion" },
+      { "question": "Globalisation enabled by IT and?", "answer": "Transport" },
+      { "question": "360km train, speed+5=time-1hr. Speed?", "answer": "40" },
+      { "question": "Barrier method of contraception?", "answer": "Condom" },
+      {
+        "question": "Silesian weavers revolted against reduced?",
+        "answer": "Payments"
+      },
+      { "question": "10 ohm wire stretched to double. R=?", "answer": "40" },
+      { "question": "Ferrous minerals contain?", "answer": "Iron" }
+    ],
+    "dup_arr18": [
+      { "question": "Value of sin^2 A + cos^2 A?", "answer": "1" },
+      { "question": "X2O dissolves in water, X is a?", "answer": "Metal" },
+      { "question": "Rinderpest is a cattle?", "answer": "Plague" },
+      { "question": "Rainbow formed by?", "answer": "Dispersion" },
+      { "question": "Globalisation enabled by IT and?", "answer": "Transport" },
+      { "question": "360km train, speed+5=time-1hr. Speed?", "answer": "40" },
+      { "question": "Barrier method of contraception?", "answer": "Condom" },
+      {
+        "question": "Silesian weavers revolted against reduced?",
+        "answer": "Payments"
+      },
+      { "question": "10 ohm wire stretched to double. R=?", "answer": "40" },
+      { "question": "Ferrous minerals contain?", "answer": "Iron" }
+    ]
+  },
+  {
+    "arr19": [
+      { "question": "Median=28.5, freq=60. x+y=?", "answer": "15" },
+      { "question": "Gas turning lime water milky?", "answer": "CO2" },
+      { "question": "WWI caused economic?", "answer": "Hardship" },
+      { "question": "TIR requires angle > critical?", "answer": "Angle" },
+      { "question": "Caste politics is about?", "answer": "Power" },
+      { "question": "Tangents from external point are?", "answer": "Equal" },
+      { "question": "Variations help in?", "answer": "Survival" },
+      { "question": "French identity symbol was?", "answer": "Flag" },
+      { "question": "1500W heater 2hr/day April at 6/unit?", "answer": "540" },
+      { "question": "Iron/steel is a ____ industry.", "answer": "Basic" }
+    ],
+    "dup_arr19": [
+      { "question": "Median=28.5, freq=60. x+y=?", "answer": "15" },
+      { "question": "Gas turning lime water milky?", "answer": "CO2" },
+      { "question": "WWI caused economic?", "answer": "Hardship" },
+      { "question": "TIR requires angle > critical?", "answer": "Angle" },
+      { "question": "Caste politics is about?", "answer": "Power" },
+      { "question": "Tangents from external point are?", "answer": "Equal" },
+      { "question": "Variations help in?", "answer": "Survival" },
+      { "question": "French identity symbol was?", "answer": "Flag" },
+      { "question": "1500W heater 2hr/day April at 6/unit?", "answer": "540" },
+      { "question": "Iron/steel is a ____ industry.", "answer": "Basic" }
+    ]
+  },
+  {
+    "arr20": [
+      { "question": "Area minor segment (r=15, angle=60)?", "answer": "20.44" },
+      { "question": "C2H6O + H2SO4(443K) -> Y. Y is?", "answer": "Ethene" },
+      { "question": "Print empowered?", "answer": "Women" },
+      {
+        "question": "Convex lens (f=24), obj 16cm. Image?",
+        "answer": "Virtual"
+      },
+      { "question": "Holding Together federation example?", "answer": "India" },
+      { "question": "BPT theorem divides sides in same?", "answer": "Ratio" },
+      { "question": "Blood sugar regulated by?", "answer": "Insulin" },
+      { "question": "Great depression caused?", "answer": "Debt" },
+      {
+        "question": "R1=4, R2=12 parallel, R3=2 series, V=10. I1?",
+        "answer": "1.5"
+      },
+      { "question": "RBI supervises ____ sector loans.", "answer": "Formal" }
+    ],
+    "dup_arr20": [
+      { "question": "Area minor segment (r=15, angle=60)?", "answer": "20.44" },
+      { "question": "C2H6O + H2SO4(443K) -> Y. Y is?", "answer": "Ethene" },
+      { "question": "Print empowered?", "answer": "Women" },
+      {
+        "question": "Convex lens (f=24), obj 16cm. Image?",
+        "answer": "Virtual"
+      },
+      { "question": "Holding Together federation example?", "answer": "India" },
+      { "question": "BPT theorem divides sides in same?", "answer": "Ratio" },
+      { "question": "Blood sugar regulated by?", "answer": "Insulin" },
+      { "question": "Great depression caused?", "answer": "Debt" },
+      {
+        "question": "R1=4, R2=12 parallel, R3=2 series, V=10. I1?",
+        "answer": "1.5"
+      },
+      { "question": "RBI supervises ____ sector loans.", "answer": "Formal" }
+    ]
+  }
+]
